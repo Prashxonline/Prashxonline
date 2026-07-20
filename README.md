@@ -9,14 +9,22 @@
                                       |_|                   
 ```
 
+<h1 align="center">ReverseBypass — Reverse Engineer & Security Researcher</h1>
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=500&color=58A6FF&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Security+Researcher;Full-Stack+Developer;10%2B+Years+Experience" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Prashxonline"><img src="https://img.shields.io/badge/GitHub-Prashxonline-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://t.me/ReverseBypass"><img src="https://img.shields.io/badge/Telegram-@ReverseBypass-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 </p>
 
 ---
 
 ```yaml
 name: ReverseBypass
+aka: Prashxonline
 location: India
 experience: 10+ years
 focus: Binary Analysis, Systems Programming, API Development
@@ -39,13 +47,13 @@ focus: Binary Analysis, Systems Programming, API Development
 
 | Project | Area |
 |---------|------|
-| [re-toolkit](https://github.com/Prashxonline/re-toolkit) | Binary Analysis Framework |
-| [binwalk-ng](https://github.com/Prashxonline/binwalk-ng) | Firmware Extraction |
-| [arm64dbg](https://github.com/Prashxonline/arm64dbg) | AArch64 Debugger |
-| [de0bfuscate](https://github.com/Prashxonline/de0bfuscate) | CFG Deobfuscation |
-| [patcher-core](https://github.com/Prashxonline/patcher-core) | Binary Patching |
-| [sig-engine](https://github.com/Prashxonline/sig-engine) | Signature Engine |
-| [trace-core](https://github.com/Prashxonline/trace-core) | Execution Tracer |
+| re-toolkit | Binary Analysis Framework |
+| binwalk-ng | Firmware Extraction |
+| arm64dbg | AArch64 Debugger |
+| de0bfuscate | CFG Deobfuscation |
+| patcher-core | Binary Patching |
+| sig-engine | Signature Engine |
+| trace-core | Execution Tracer |
 
 ## 🌐 Open Source
 
@@ -54,16 +62,6 @@ focus: Binary Analysis, Systems Programming, API Development
 | [resso-music-api](https://github.com/Prashxonline/resso-music-api) | Music streaming API |
 | [tgdost](https://github.com/Prashxonline/tgdost) | Telegram automation bot |
 | [Riomfilms](https://github.com/Prashxonline/Riomfilms) | Web streaming platform |
-
----
-
-## 📬 Contact
-
-<p align="center">
-  <a href="https://t.me/ReverseBypass">
-    <img src="https://img.shields.io/badge/Telegram-@ReverseBypass-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-</p>
 
 ---
 
@@ -78,4 +76,3 @@ focus: Binary Analysis, Systems Programming, API Development
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Prashxonline&color=5866FF&style=flat-square&label=visitors" />
 </p>
-

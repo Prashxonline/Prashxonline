@@ -57,15 +57,12 @@ focus: Binary Analysis, Systems Programming, API Development
 
 ---
 
-## 📈 Stats
+## 📬 Contact
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prashxonline&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=Prashxonline&theme=github-dark&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashxonline&layout=compact&theme=github_dark&hide_border=true" width="40%" />
+  <a href="https://t.me/ReverseBypass">
+    <img src="https://img.shields.io/badge/Telegram-@ReverseBypass-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
 </p>
 
 ---

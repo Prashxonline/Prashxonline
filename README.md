@@ -1,86 +1,84 @@
-```math
-\   _   _   _____   _____   _   _   _   _   _   _
-|  / \ |_ _|  ___| |  _  | | | | | \ | | \ | | \ | |
-| / _ \ | || |_    | | | | | | | |  \| |  \| |  \| |
-|/ ___ \| ||  _|   | | | | | | | | |\  | |\  | |\  |
-/_/   \_\_|_|     |_| |_| |_| |_|_| \_|_| \_|_| \_|
+```
+ _____                           _____                      
+|  __ \                         |  _  |                     
+| |__) |_____   _____ _ __ ___  | | | |_ __   ___ _ __      
+|  _  // _ \ \ / / _ \ '__/ __| | | | | '_ \ / _ \ '__| 
+| | \ \  __/\ V /  __/ |  \__ \ \ \_/ / |_) |  __/ |        
+|_|  \_\___| \_/ \___|_|  |___/  \___/| .__/ \___|_|        
+                                      | |                   
+                                      |_|                   
 ```
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00FF00&center=true&vCenter=true&width=500&lines=Reverse+Engineer;Security+Researcher;Full-Stack+Developer;10%2B+Years+of+Experience" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=500&color=58A6FF&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Security+Researcher;Full-Stack+Developer;10%2B+Years+Experience" />
 </p>
 
 ---
 
 ```yaml
 name: ReverseBypass
-alias: Prashxonline
 location: India
-role: Principal Security Engineer / Reverse Engineer
 experience: 10+ years
-languages:
-  - Python (Advanced)
-  - C/C++ (Reverse Engineering)
-  - ARM64 / x86_64 Assembly
-  - JavaScript / TypeScript
-  - Rust (Systems Programming)
-
-focus_areas:
-  - Binary Analysis & Exploitation
-  - Firmware Reverse Engineering
-  - Malware Analysis
-  - API Development & Automation
-  - Low-level Debugging
-
-tools:
-  - IDA Pro / Ghidra / Binary Ninja
-  - GDB / LLDB / WinDbg
-  - Frida / Unicorn / QEMU
-  - Radare2 / Rizin
-  - Custom RE tooling
+focus: Binary Analysis, Systems Programming, API Development
 ```
 
----
-
-## 🏗️ Private Research Projects
-
-| Project | Description | Status |
-|---------|-------------|--------|
-| [re-toolkit](https://github.com/Prashxonline/re-toolkit) | Multi-architecture binary analysis framework | Active |
-| [binwalk-ng](https://github.com/Prashxonline/binwalk-ng) | Next-gen firmware extraction & entropy analysis | Active |
-| [arm64dbg](https://github.com/Prashxonline/arm64dbg) | AArch64 userspace debugger | Active |
-| [de0bfuscate](https://github.com/Prashxonline/de0bfuscate) | Control-flow deobfuscation engine | Active |
-| [unstrip-symbols](https://github.com/Prashxonline/unstrip-symbols) | DWARF-based symbol recovery | Active |
-| [patcher-core](https://github.com/Prashxonline/patcher-core) | Binary patching framework | Active |
-| [sig-engine](https://github.com/Prashxonline/sig-engine) | Machine-code signature engine | Active |
-| [frida-scripts](https://github.com/Prashxonline/frida-scripts) | Runtime instrumentation scripts | Active |
-| [reid-analyzer](https://github.com/Prashxonline/reid-analyzer) | Collaborative RE IDE | Active |
-| [trace-core](https://github.com/Prashxonline/trace-core) | Execution tracer & constraint solver | Active |
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/ARM64-0091BD?style=for-the-badge&logo=arm&logoColor=white" />
+  <img src="https://img.shields.io/badge/x86-FF6C2C?style=for-the-badge&logo=intel&logoColor=white" />
+</p>
 
 ---
+
+## 🔬 Research (Private)
+
+| Project | Area |
+|---------|------|
+| [re-toolkit](https://github.com/Prashxonline/re-toolkit) | Binary Analysis Framework |
+| [binwalk-ng](https://github.com/Prashxonline/binwalk-ng) | Firmware Extraction |
+| [arm64dbg](https://github.com/Prashxonline/arm64dbg) | AArch64 Debugger |
+| [de0bfuscate](https://github.com/Prashxonline/de0bfuscate) | CFG Deobfuscation |
+| [patcher-core](https://github.com/Prashxonline/patcher-core) | Binary Patching |
+| [sig-engine](https://github.com/Prashxonline/sig-engine) | Signature Engine |
+| [trace-core](https://github.com/Prashxonline/trace-core) | Execution Tracer |
 
 ## 🌐 Open Source
 
 | Project | Description |
 |---------|-------------|
-| [resso-music-api](https://github.com/Prashxonline/resso-music-api) | Music streaming API — YouTube Music backend |
+| [resso-music-api](https://github.com/Prashxonline/resso-music-api) | Music streaming API |
 | [tgdost](https://github.com/Prashxonline/tgdost) | Telegram automation bot |
-| [Riomfilms](https://github.com/Prashxonline/Riomfilms) | Web-based streaming platform |
+| [Riomfilms](https://github.com/Prashxonline/Riomfilms) | Web streaming platform |
 
 ---
 
-## 📊 GitHub Stats
+## 📈 Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prashxonline&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prashxonline&theme=dark&hide_border=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Prashxonline&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Prashxonline&theme=dark&hide_border=true&background=0D1117" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashxonline&layout=compact&theme=dark&hide_border=true&bg_color=0D1117" width="40%" />
+</p>
+
+---
+
+## 🛠️ Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,rust,javascript,typescript,go,bash,linux,docker,git,github,fastapi,flask,nodejs,react,html,css,sqlite,mongodb,redis,nginx,aws" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Prashxonline&label=Profile+Visits&color=red&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=Prashxonline&color=5866FF&style=flat-square&label=visitors" />
 </p>
-
-> *"It's not a bug — it's an undocumented feature."*
 

@@ -1,78 +1,37 @@
-```
- _____                           _____                      
-|  __ \                         |  _  |                     
-| |__) |_____   _____ _ __ ___  | | | |_ __   ___ _ __      
-|  _  // _ \ \ / / _ \ '__/ __| | | | | '_ \ / _ \ '__| 
-| | \ \  __/\ V /  __/ |  \__ \ \ \_/ / |_) |  __/ |        
-|_|  \_\___| \_/ \___|_|  |___/  \___/| .__/ \___|_|        
-                                      | |                   
-                                      |_|                   
-```
+# ReverseBypass
 
-<h1 align="center">ReverseBypass — Reverse Engineer & Security Researcher</h1>
+`Prashxonline` · India · [Telegram (@ReverseBypass)](https://t.me/ReverseBypass)
+
+I work on binary analysis, reverse engineering, mobile apps (Android and iOS), and web tooling.
+
+## Featured project
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=500&color=58A6FF&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Security+Researcher;Full-Stack+Developer;10%2B+Years+Experience" />
+  <a href="https://github.com/Prashxonline/Namaste">
+    <img src="https://raw.githubusercontent.com/Prashxonline/Namaste/main/docs/screenshots/hero.png" width="760" alt="Namaste Android music player screenshots">
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Prashxonline"><img src="https://img.shields.io/badge/GitHub-Prashxonline-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://t.me/ReverseBypass"><img src="https://img.shields.io/badge/Telegram-@ReverseBypass-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-</p>
+**[Namaste (नमस्ते)](https://github.com/Prashxonline/Namaste)** is an offline-first Android music player written in Kotlin with Jetpack Compose, Media3, and NewPipe Extractor (GPL-3.0). It downloads tracks for offline playback, caches stream URLs, normalizes audio loudness, and switches Home to downloaded songs when offline.
 
----
+## Public repositories
 
-```yaml
-name: ReverseBypass
-aka: Prashxonline
-location: India
-experience: 10+ years
-focus: Binary Analysis, Systems Programming, API Development
-```
+| Repository | Language | Notes |
+|---|---|---|
+| [Namaste](https://github.com/Prashxonline/Namaste) | Kotlin | Offline-first Android music player (GPL-3.0) |
+| [PhoneWala](https://github.com/Prashxonline/PhoneWala) | Swift | iOS application |
+| [RessoX-Web](https://github.com/Prashxonline/RessoX-Web) | HTML / CSS / JS | Website and web player for RessoX Music |
+| [roxx-anti](https://github.com/Prashxonline/roxx-anti) | TypeScript | Backend and React admin panel |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/ARM64-0091BD?style=for-the-badge&logo=arm&logoColor=white" />
-  <img src="https://img.shields.io/badge/x86-FF6C2C?style=for-the-badge&logo=intel&logoColor=white" />
-</p>
+## Private research
 
----
+Maintained privately: `re-toolkit` (binary analysis framework), `binwalk-ng` (firmware extraction), `arm64dbg` (AArch64 debugger), `de0bfuscate` (CFG deobfuscation), `patcher-core` (binary patching), `sig-engine` (signature matching), and `trace-core` (execution tracing).
 
-## 🔬 Research (Private)
+## Stack
 
-| Project | Area |
-|---------|------|
-| re-toolkit | Binary Analysis Framework |
-| binwalk-ng | Firmware Extraction |
-| arm64dbg | AArch64 Debugger |
-| de0bfuscate | CFG Deobfuscation |
-| patcher-core | Binary Patching |
-| sig-engine | Signature Engine |
-| trace-core | Execution Tracer |
+`Kotlin` · `Swift` · `TypeScript` · `Python` · `C / C++` · `Rust` · `JavaScript` · `Bash` · `ARM64 / x86`
 
-## 🌐 Open Source
+## Contact
 
-| Project | Description |
-|---------|-------------|
-| [resso-music-api](https://github.com/Prashxonline/resso-music-api) | Music streaming API |
-| [tgdost](https://github.com/Prashxonline/tgdost) | Telegram automation bot |
-| [Riomfilms](https://github.com/Prashxonline/Riomfilms) | Web streaming platform |
-
----
-
-## 🛠️ Languages & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,rust,javascript,typescript,go,bash,linux,docker,git,github,fastapi,flask,nodejs,react,html,css,sqlite,mongodb,redis,nginx,aws" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Prashxonline&color=5866FF&style=flat-square&label=visitors" />
-</p>
+- GitHub: [@Prashxonline](https://github.com/Prashxonline)
+- Telegram: [@ReverseBypass](https://t.me/ReverseBypass)

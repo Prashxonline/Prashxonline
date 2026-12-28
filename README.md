@@ -20,8 +20,6 @@ I work on binary analysis, reverse engineering, mobile apps (Android and iOS), a
 |---|---|---|
 | [Namaste](https://github.com/Prashxonline/Namaste) | Kotlin | Offline-first Android music player (GPL-3.0) |
 | [PhoneWala](https://github.com/Prashxonline/PhoneWala) | Swift | iOS application |
-| [RessoX-Web](https://github.com/Prashxonline/RessoX-Web) | HTML / CSS / JS | Website and web player for RessoX Music |
-| [roxx-anti](https://github.com/Prashxonline/roxx-anti) | TypeScript | Backend and React admin panel |
 
 ## Private research
 

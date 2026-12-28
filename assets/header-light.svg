@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" fill="none" role="img" aria-label="ReverseBypass - @Prashxonline">
+  <rect x="0.5" y="0.5" width="959" height="207" rx="16" fill="#F7F4EF" stroke="#E3DDD3"/>
+  <circle cx="740" cy="44" r="1.4" fill="#DED8CE" opacity="0.18"/>
+  <circle cx="764" cy="44" r="1.4" fill="#DED8CE" opacity="0.24"/>
+  <circle cx="788" cy="44" r="1.4" fill="#DED8CE" opacity="0.31"/>
+  <circle cx="812" cy="44" r="1.4" fill="#DED8CE" opacity="0.37"/>
+  <circle cx="836" cy="44" r="1.4" fill="#DED8CE" opacity="0.44"/>
+  <circle cx="860" cy="44" r="1.4" fill="#DED8CE" opacity="0.5"/>
+  <circle cx="884" cy="44" r="1.4" fill="#DED8CE" opacity="0.57"/>
+  <circle cx="908" cy="44" r="1.4" fill="#DED8CE" opacity="0.63"/>
+  <circle cx="740" cy="68" r="1.4" fill="#DED8CE" opacity="0.18"/>
+  <circle cx="764" cy="68" r="1.4" fill="#DED8CE" opacity="0.24"/>
+  <circle cx="788" cy="68" r="1.4" fill="#DED8CE" opacity="0.31"/>
+  <circle cx="812" cy="68" r="1.4" fill="#DED8CE" opacity="0.37"/>
+  <circle cx="836" cy="68" r="1.4" fill="#DED8CE" opacity="0.44"/>
+  <circle cx="860" cy="68" r="1.4" fill="#DED8CE" opacity="0.5"/>
+  <circle cx="884" cy="68" r="1.4" fill="#DED8CE" opacity="0.57"/>
+  <circle cx="908" cy="68" r="1.4" fill="#DED8CE" opacity="0.63"/>
+  <circle cx="740" cy="92" r="1.4" fill="#DED8CE" opacity="0.18"/>
+  <circle cx="764" cy="92" r="1.4" fill="#DED8CE" opacity="0.24"/>
+  <circle cx="788" cy="92" r="1.4" fill="#DED8CE" opacity="0.31"/>
+  <circle cx="812" cy="92" r="1.4" fill="#DED8CE" opacity="0.37"/>
+  <circle cx="836" cy="92" r="1.4" fill="#DED8CE" opacity="0.44"/>
+  <circle cx="860" cy="92" r="1.4" fill="#DED8CE" opacity="0.5"/>
+  <circle cx="884" cy="92" r="1.4" fill="#DED8CE" opacity="0.57"/>
+  <circle cx="908" cy="92" r="1.4" fill="#DED8CE" opacity="0.63"/>
+  <circle cx="740" cy="116" r="1.4" fill="#DED8CE" opacity="0.18"/>
+  <circle cx="764" cy="116" r="1.4" fill="#DED8CE" opacity="0.24"/>
+  <circle cx="788" cy="116" r="1.4" fill="#DED8CE" opacity="0.31"/>
+  <circle cx="812" cy="116" r="1.4" fill="#DED8CE" opacity="0.37"/>
+  <circle cx="836" cy="116" r="1.4" fill="#DED8CE" opacity="0.44"/>
+  <circle cx="860" cy="116" r="1.4" fill="#DED8CE" opacity="0.5"/>
+  <circle cx="884" cy="116" r="1.4" fill="#DED8CE" opacity="0.57"/>
+  <circle cx="908" cy="116" r="1.4" fill="#DED8CE" opacity="0.63"/>
+  <circle cx="740" cy="140" r="1.4" fill="#DED8CE" opacity="0.18"/>
+  <circle cx="764" cy="140" r="1.4" fill="#DED8CE" opacity="0.24"/>
+  <circle cx="788" cy="140" r="1.4" fill="#DED8CE" opacity="0.31"/>
+  <circle cx="812" cy="140" r="1.4" fill="#DED8CE" opacity="0.37"/>
+  <circle cx="836" cy="140" r="1.4" fill="#DED8CE" opacity="0.44"/>
+  <circle cx="860" cy="140" r="1.4" fill="#DED8CE" opacity="0.5"/>
+  <circle cx="884" cy="140" r="1.4" fill="#DED8CE" opacity="0.57"/>
+  <circle cx="908" cy="140" r="1.4" fill="#DED8CE" opacity="0.63"/>
+  <circle cx="740" cy="164" r="1.4" fill="#DED8CE" opacity="0.18"/>
+  <circle cx="764" cy="164" r="1.4" fill="#DED8CE" opacity="0.24"/>
+  <circle cx="788" cy="164" r="1.4" fill="#DED8CE" opacity="0.31"/>
+  <circle cx="812" cy="164" r="1.4" fill="#DED8CE" opacity="0.37"/>
+  <circle cx="836" cy="164" r="1.4" fill="#DED8CE" opacity="0.44"/>
+  <circle cx="860" cy="164" r="1.4" fill="#DED8CE" opacity="0.5"/>
+  <circle cx="884" cy="164" r="1.4" fill="#DED8CE" opacity="0.57"/>
+  <circle cx="908" cy="164" r="1.4" fill="#DED8CE" opacity="0.63"/>
+
+  <!-- Left monogram mark -->
+  <rect x="44" y="42" width="40" height="40" rx="10" fill="#FFFFFF" stroke="#E3DDD3"/>
+  <text x="64" y="67" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#B84712">RB</text>
+
+  <!-- Identity meta -->
+  <circle cx="102" cy="62" r="3.5" fill="#B84712"/>
+  <text x="114" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#5C564F">@Prashxonline  ·  India</text>
+
+  <!-- Wordmark -->
+  <text x="44" y="132" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.4" fill="#171512">ReverseBypass</text>
+
+  <!-- Short accent rule -->
+  <rect x="44" y="148" width="52" height="3" rx="1.5" fill="#B84712"/>
+
+  <!-- Single plain line -->
+  <text x="110" y="170" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5C564F">Binary analysis, mobile apps (Android and iOS), and web tooling.</text>
+  <rect x="44" y="164" width="52" height="1" fill="#E3DDD3"/>
+
+  <!-- Right subtle hex badge -->
+  <rect x="782" y="76" width="132" height="56" rx="12" fill="#FFFFFF" stroke="#E3DDD3"/>
+  <text x="848" y="99" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#877F76">0x4E414D41</text>
+  <text x="848" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#B84712">arm64 · x86_64</text>
+</svg>

@@ -1,35 +1,58 @@
-# ReverseBypass
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="ReverseBypass (@Prashxonline)" src="./assets/header-dark.svg" width="100%">
+</picture>
 
-`Prashxonline` · India · [Telegram (@ReverseBypass)](https://t.me/ReverseBypass)
+<br>
 
-I work on binary analysis, reverse engineering, mobile apps (Android and iOS), and web tooling.
-
-## Featured project
+### Featured
 
 <p align="center">
   <a href="https://github.com/Prashxonline/Namaste">
-    <img src="https://raw.githubusercontent.com/Prashxonline/Namaste/main/docs/screenshots/hero.png" width="760" alt="Namaste Android music player screenshots">
+    <img src="https://raw.githubusercontent.com/Prashxonline/Namaste/main/docs/screenshots/hero.png" width="820" alt="Namaste Android music player screenshots">
   </a>
 </p>
 
-**[Namaste (नमस्ते)](https://github.com/Prashxonline/Namaste)** is an offline-first Android music player written in Kotlin with Jetpack Compose, Media3, and NewPipe Extractor (GPL-3.0). It downloads tracks for offline playback, caches stream URLs, normalizes audio loudness, and switches Home to downloaded songs when offline.
+**[Namaste (नमस्ते)](https://github.com/Prashxonline/Namaste)** is an offline-first Android music player built with Kotlin, Jetpack Compose, Media3, and NewPipe Extractor (`GPL-3.0`). It downloads tracks to app-private storage, caches stream URLs, normalizes loudness, and shows downloaded songs only when offline.
 
-## Public repositories
+[Source](https://github.com/Prashxonline/Namaste) · [Screenshots](https://github.com/Prashxonline/Namaste#screenshots) · [GPL-3.0](https://github.com/Prashxonline/Namaste/blob/main/LICENSE)
 
-| Repository | Language | Notes |
+---
+
+### Public projects
+
+| Project | Platform | Summary |
 |---|---|---|
-| [Namaste](https://github.com/Prashxonline/Namaste) | Kotlin | Offline-first Android music player (GPL-3.0) |
-| [PhoneWala](https://github.com/Prashxonline/PhoneWala) | Swift | iOS application |
+| [**Namaste**](https://github.com/Prashxonline/Namaste) | Android · Kotlin | Offline-first music player with Jetpack Compose and Media3 (`GPL-3.0`) |
+| [**PhoneWala**](https://github.com/Prashxonline/PhoneWala) | iOS · Swift | Native iOS application |
 
-## Private research
+---
 
-Maintained privately: `re-toolkit` (binary analysis framework), `binwalk-ng` (firmware extraction), `arm64dbg` (AArch64 debugger), `de0bfuscate` (CFG deobfuscation), `patcher-core` (binary patching), `sig-engine` (signature matching), and `trace-core` (execution tracing).
+### Stack
 
-## Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Languages and platforms" src="./assets/stack-dark.svg" width="100%">
+</picture>
 
-`Kotlin` · `Swift` · `TypeScript` · `Python` · `C / C++` · `Rust` · `JavaScript` · `Bash` · `ARM64 / x86`
+---
 
-## Contact
+### Private research
 
-- GitHub: [@Prashxonline](https://github.com/Prashxonline)
-- Telegram: [@ReverseBypass](https://t.me/ReverseBypass)
+Tools maintained outside public releases:
+
+| Area | Repositories |
+|---|---|
+| Analysis & tracing | `re-toolkit` · `trace-core` · `sig-engine` |
+| Binaries & firmware | `binwalk-ng` · `patcher-core` · `de0bfuscate` |
+| Debugging | `arm64dbg` · `unstrip-symbols` · `frida-scripts` |
+
+---
+
+<p align="center">
+  <a href="https://github.com/Prashxonline">GitHub</a> ·
+  <a href="https://t.me/ReverseBypass">Telegram</a> ·
+  <a href="https://github.com/Prashxonline/Namaste">Namaste</a>
+</p>
